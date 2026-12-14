@@ -1,0 +1,66 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+  background-color: #172554;
+  color: white;
+  gap: 25px;
+}
+
+.logo {
+  font-size: 26px;
+  color: #f59e0b;
+}
+
+.nav-links {
+  display: flex;
+  gap: 22px;
+  list-style: none;
+}
+
+.nav-links li {
+  cursor: pointer;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  padding: 10px 14px;
+  border-radius: 8px;
+  color: #172554;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  width: 160px;
+}
+
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-icons svg {
+  cursor: pointer;
+}
+
+.cart-icon {
+  position: relative;
+  cursor: pointer;
+}
+
+.cart-icon span {
+  position: absolute;
+  top: -5px;
+  right: -25px;
+  background: #f59e0b;
+  color: white;
+  font-size: 11px;
+  padding: 3px 5px;
+  border-radius: 50%;
+}
