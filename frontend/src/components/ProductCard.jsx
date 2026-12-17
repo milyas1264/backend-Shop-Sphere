@@ -11,6 +11,7 @@ function ProductCard({ product }) {
         <p>{product.category}</p>
 
         <h4>Rs. {product.price}</h4>
+        <h4>ID. {product.id}</h4>
 
         <button>Add to Cart</button>
       </div>
