@@ -1,0 +1,30 @@
+.categories {
+  padding: 50px 8%;
+}
+
+.categories h2 {
+  color: #172554;
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+.category-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.category-card {
+  background-color: #eff6ff;
+  padding: 35px 15px;
+  text-align: center;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.category-card:hover {
+  background-color: #172554;
+  color: white;
+  transform: translateY(-5px);
+}
