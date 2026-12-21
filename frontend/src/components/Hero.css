@@ -48,3 +48,18 @@
   object-fit: cover;
   border-radius: 15px;
 }
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    padding: 35px 5%;
+  }
+
+  .hero-content h1 {
+    font-size: 32px;
+  }
+
+  .hero-image img {
+    height: 250px;
+  }
+}

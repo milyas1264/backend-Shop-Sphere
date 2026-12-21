@@ -5,6 +5,7 @@ const products = [
     category: "Electronics",
     price: 4500,
     image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500",
+    rating: 4.5,
   },
   {
     id: 2,
@@ -12,6 +13,7 @@ const products = [
     category: "Electronics",
     price: 6500,
     image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500",
+    rating: 4.5,
   },
   {
     id: 3,
@@ -19,6 +21,7 @@ const products = [
     category: "Shoes",
     price: 5500,
     image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500",
+    rating: 4.5,
   },
   {
     id: 4,
@@ -26,6 +29,7 @@ const products = [
     category: "Accessories",
     price: 3500,
     image: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500",
+    rating: 4.5,
   },
 ];
 

@@ -9,6 +9,7 @@ function ProductCard({ product }) {
         <h3>{product.name}</h3>
 
         <p>{product.category}</p>
+        <p>⭐ {product.rating} / 5</p>
 
         <h4>Rs. {product.price}</h4>
         <h4>ID. {product.id}</h4>
