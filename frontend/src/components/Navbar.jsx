@@ -1,9 +1,7 @@
 import "./Navbar.css";
+import { Search, ShoppingCart, UserRound, Heart, Menu } from "lucide-react";
 
-import { Search, ShoppingCart, UserRound, Heart } from "lucide-react";
-import { Menu } from "lucide-react";
-
-function Navbar() {
+function Navbar({ cartCount }) {
   return (
     <nav className="navbar">
       {/* Website Logo */}
@@ -31,7 +29,7 @@ function Navbar() {
 
         <div className="cart-icon">
           <ShoppingCart size={28} />
-          <span>0</span>
+          <span>{cartCount}</span>
         </div>
         <Menu size={24} />
       </div>
